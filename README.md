@@ -1,7 +1,7 @@
  
 <div align="center">
 
-<img src="assets/powerbds-logo.png" alt="PowerBDS Logo" width="180">
+<img src="https://github.com/teamshinex/powerbds/blob/main/powerbds.png?raw=true" alt="PowerBDS Logo" width="180">
 
 # PowerBDS
 
