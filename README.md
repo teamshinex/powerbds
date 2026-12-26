@@ -109,6 +109,6 @@ PowerBDS의 오픈소스 코드는 **MIT License**를 따릅니다.
 
 **PowerBDS**
 
-*Built for a better Bedrock server experience.*
+*made in team shinex*
 
 </div>
